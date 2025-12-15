@@ -1,0 +1,13 @@
+Environment = "dev"
+enable_network_rules = true
+network_rules_default_action = "Allow"
+virtual_network_subnet_ids = ["/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/my-resource-group/providers/Microsoft.Network/virtualNetworks/my-virtual-network/subnets/my-subnet"]
+storage_account_name = "my-storage-account"
+resource_group_name = "my-resource-group"
+location = "eastus"
+account_tier = "Standard"
+account_replication_type = "LRS"
+public_network_access_enabled = true
+log_analytics_workspace_id = "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/my-resource-group/providers/Microsoft.OperationalInsights/workspaces/my-log-analytics-workspace"
+storage_account_endpoint_name = "my-storage-account-endpoint"
+subnet_id = "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/my-resource-group/providers/Microsoft.Network/virtualNetworks/my-virtual-network/subnets/my-subnet"
